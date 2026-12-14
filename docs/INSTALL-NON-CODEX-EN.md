@@ -31,7 +31,7 @@ If stock vendor OpenWrt 21.02.7 has no LuCI, first follow [the optional LuCI boo
 Clone the official source and build it:
 
 ```sh
-git clone https://github.com/Floop3/luci-app-sbair-modem.git floop3
+git clone https://github.com/dotoroi/luci-app-sbair-modem.git floop3
 cd floop3
 ./build.sh
 ```
@@ -43,7 +43,7 @@ cd floop3
 Install Go 1.25.5 or later from [go.dev/dl](https://go.dev/dl/) and ensure its `go/bin` directory is on `PATH`. Install Git for Windows from [git-scm.com](https://git-scm.com/download/win). Use **Git Bash** for the project scripts; it supplies the POSIX-compatible shell and tools they need. Install Python 3 and make `python3` or `python` available in Git Bash. Packaging defaults to `python3`; set `PYTHON3=python` if that is the command your Python installation provides.
 
 ```sh
-git clone https://github.com/Floop3/luci-app-sbair-modem.git floop3
+git clone https://github.com/dotoroi/luci-app-sbair-modem.git floop3
 cd floop3
 ./build.sh
 ./tools/package-release.sh vX.Y.Z

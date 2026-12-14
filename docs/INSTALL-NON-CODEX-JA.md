@@ -31,7 +31,7 @@ Floop3はSoftBank Air 6のメーカー版ファームウェア環境向けで、
 公式ソースを取得してビルドします。
 
 ```sh
-git clone https://github.com/Floop3/luci-app-sbair-modem.git floop3
+git clone https://github.com/dotoroi/luci-app-sbair-modem.git floop3
 cd floop3
 ./build.sh
 ```
@@ -43,7 +43,7 @@ cd floop3
 [go.dev/dl](https://go.dev/dl/)からGo 1.25.5以降をインストールし、`go/bin`を`PATH`に追加します。[Git for Windows](https://git-scm.com/download/win)もインストールしてください。プロジェクトのスクリプトはPOSIX互換シェルとツールを使うため、**Git Bash**から実行します。Python 3もインストールし、`python3`または`python`がGit Bashから使えるようにします。パッケージ作成は`python3`を既定で使用します。Pythonコマンド名が`python`の場合は`PYTHON3=python`を指定します。
 
 ```sh
-git clone https://github.com/Floop3/luci-app-sbair-modem.git floop3
+git clone https://github.com/dotoroi/luci-app-sbair-modem.git floop3
 cd floop3
 ./build.sh
 ./tools/package-release.sh vX.Y.Z

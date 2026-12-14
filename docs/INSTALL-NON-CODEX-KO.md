@@ -63,7 +63,7 @@ sha256sum -c SHA256SUMS && sh ./install.sh --check && sh ./install.sh /
 릴리스 파일을 쓰지 않고 직접 빌드하려면 WSL에서:
 
 ```sh
-git clone https://github.com/Floop3/luci-app-sbair-modem.git floop3
+git clone https://github.com/dotoroi/luci-app-sbair-modem.git floop3
 cd floop3
 ./build.sh
 ```
@@ -75,7 +75,7 @@ cd floop3
 [go.dev/dl](https://go.dev/dl/)에서 Go 1.25.5 이상을 설치하고 `go/bin` 디렉터리를 `PATH`에 추가합니다. [Git for Windows](https://git-scm.com/download/win)도 설치하십시오. 프로젝트 스크립트는 POSIX 호환 셸과 도구를 사용하므로 **Git Bash**에서 실행합니다. Python 3도 설치해 Git Bash에서 `python3` 또는 `python` 명령을 쓸 수 있게 합니다. 패키징은 기본적으로 `python3`을 사용하며, Python 명령이 `python`이라면 `PYTHON3=python`을 지정합니다.
 
 ```sh
-git clone https://github.com/Floop3/luci-app-sbair-modem.git floop3
+git clone https://github.com/dotoroi/luci-app-sbair-modem.git floop3
 cd floop3
 ./build.sh
 ./tools/package-release.sh vX.Y.Z
