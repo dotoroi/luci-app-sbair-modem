@@ -1,5 +1,7 @@
 # Air Terminal 6 호환성 및 펌웨어 참고
 
+[English](FIRMWARE-COMPATIBILITY-EN.md) · [日本語](FIRMWARE-COMPATIBILITY-JA.md) · [한국어](FIRMWARE-COMPATIBILITY-KO.md)
+
 Floop3는 SoftBank Air 6(RG620T-SBK / RUDOLF / SBA6D) 제조사 펌웨어 환경용입니다. 일반 upstream OpenWrt용 범용 패키지가 아닙니다.
 
 ## 설치기가 확인하는 항목

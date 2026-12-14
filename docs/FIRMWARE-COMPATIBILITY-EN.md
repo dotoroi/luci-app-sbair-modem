@@ -1,5 +1,7 @@
 # Air Terminal 6 compatibility and firmware notes
 
+[English](FIRMWARE-COMPATIBILITY-EN.md) · [日本語](FIRMWARE-COMPATIBILITY-JA.md) · [한국어](FIRMWARE-COMPATIBILITY-KO.md)
+
 Floop3 is for the SoftBank Air 6 (RG620T-SBK / RUDOLF / SBA6D) vendor firmware environment. It is not a general-purpose package for upstream OpenWrt.
 
 ## Installer checks
